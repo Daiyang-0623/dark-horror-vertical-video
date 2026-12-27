@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dark-horror-vertical-video",
+  "displayName": "Dark Horror Vertical Video",
+  "version": "1.0.0",
+  "description": "End-to-end production workflow for vertical (9:16, <=5 min) dark cinematic horror story videos with English multi-voice narration, synced EN/ZH bilingual subtitles, pixel-locked A/B differential Codex prompts, and fast uint8 screen VFX.",
+  "suggestedPrompts": [
+    "把这篇 Reddit r/nosleep 故事做成 9:16 暗黑恐怖短视频，先出分镜表和 Codex 生图提示词",
+    "Turn this horror story into a 9:16 dark cinematic vertical video—start with the <=20s shot table and Codex prompt pack",
+    "给现有恐怖短视频做 V2 升级：拆分超长镜头并加上沉浸式屏幕动效"
+  ]
+}
